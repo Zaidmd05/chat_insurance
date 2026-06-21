@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+}
+
+.field {
+  @apply mt-2 w-full border border-line bg-white px-3 py-3 text-sm font-semibold outline-none transition focus:border-fern focus:ring-2 focus:ring-fern/20;
+}
+
+.panel {
+  @apply border border-line bg-white p-5 shadow-[6px_6px_0_rgba(13,92,99,.16)];
+}
+
+.section-title {
+  @apply flex items-center gap-2 text-sm font-black uppercase tracking-[.16em] text-fern;
+}
+
+.chat-bubble {
+  @apply max-w-[82%] whitespace-pre-wrap border border-line px-3 py-2 text-sm leading-6;
+}
+
+.chat-user {
+  @apply ml-auto bg-fern text-white;
+}
+
+.chat-bot {
+  @apply bg-white text-ink;
+}
